@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pandas
+yfinance
+SQLAlchemy
+aiofiles
+python-multipart

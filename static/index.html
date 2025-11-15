@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Data Dashboard</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h3>Companies</h3>
+        <div id="company-list">
+            </div>
+    </nav>
+
+    <main>
+        <h1 id="chart-title">Select a Company</h1>
+        
+        <div id="stock-summary">
+            <div>
+                <span>52-Week High</span>
+                <strong id="summary-high">--</strong>
+            </div>
+            <div>
+                <span>52-Week Low</span>
+                <strong id="summary-low">--</strong>
+            </div>
+            <div>
+                <span>52-Week Avg. Close</span>
+                <strong id="summary-avg">--</strong>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="stockChart"></canvas>
+        </div>
+
+        <div class="filters">
+            <h3>Compare Two Stocks (Last 30 Days)</h3>
+            <select id="compare-symbol1"></select>
+            <select id="compare-symbol2"></select>
+            <button id="compare-btn">Compare</button>
+        </div>
+        <div class="chart-container" id="compare-chart-container" style="display:none; margin-top: 20px;">
+            <canvas id="compareChart"></canvas>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

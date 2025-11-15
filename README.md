@@ -1,5 +1,13 @@
 # 🚀 Stock Data Intelligence Dashboard
 
+**Check out the live demo:** **[https://stock-dashboard.onrender.com](https://stock-dashboard.onrender.com)**
+
+
+
+This project is a mini financial data platform...
+
+# 🚀 Stock Data Intelligence Dashboard
+
 This project is a mini financial data platform built for the Jarnox internship assignment. It includes a Python backend (FastAPI) that serves processed stock market data, and a modern, dark-mode frontend (HTML/JS/Chart.js) to visualize it.
 
 
